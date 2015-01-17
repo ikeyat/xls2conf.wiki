@@ -1,7 +1,11 @@
 ## 簡易サンプル
 
 ## 外部Jarの使用
+-classpathオプションではなく、-docletオプションに外部Jarを:区切りで繋げる。
+
 ## 引数
+Doclet#optionLength()でreturn 0以外を返さないと不正な引数と扱われてしまう。
+
 ## Mavenでの使用方法
 
 ## 参考元
