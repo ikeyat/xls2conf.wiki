@@ -19,6 +19,12 @@ public static int optionLength(String option) {
 }
 ```
 
+※追記
+```xml
+<useStandardDocletOptions>false</useStandardDocletOptions>
+```
+にすれば上記は不要。
+
 ## 参考元
 http://argius.hatenablog.jp/entry/2014/01/07/222423
 https://docs.oracle.com/javase/jp/1.5.0/guide/javadoc/doclet/overview.html
