@@ -7,6 +7,7 @@
 Doclet#optionLength()でreturn 0以外を返さないと不正な引数と扱われてしまう。
 
 ## Mavenでの使用方法
+http://d.hatena.ne.jp/tanamon/20090624/1245843895
 
 ## 参考元
 http://argius.hatenablog.jp/entry/2014/01/07/222423
