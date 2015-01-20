@@ -16,7 +16,7 @@ javadocのアノテーションをセルにマッピングしたり、テスト�
 | #row#date#YYYY/MM/DD  | row | フォーマットにしたがった現在日付 |
 
 ## 利用方法(Maven)
-通常のjavadocと切り替える仕組みがないので、Mavenのprofileを使って通常javadocと切り替えると良い。
+通常のjavadocと切り替える仕組みがないのが課題。
 ```xml
     <build>
         <plugins>
