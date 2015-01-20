@@ -31,6 +31,7 @@ javadocのアノテーションをセルにマッピングしたり、テスト�
                         <version>1.0-SNAPSHOT</version>
                     </docletArtifact>
                     <useStandardDocletOptions>false</useStandardDocletOptions>
+                    <encoding>UTF-8</encoding>
                     <additionalparam>
                         -template ${project.basedir}/report/template/sheet_01.xls
                         -reportdir ${project.basedir}/report/testlist
