@@ -1,16 +1,16 @@
 ## 概要
 jUnitのテストケースのjavadocをExcelに生成させる機能です。
-javadocのアノテーションをセルにマッピングしたり、テストメソッド名を抽出することができます。
+javadocのタグ(@xxx)をセルにマッピングしたり、テストメソッド名を抽出することができます。
 カスタムDocletとして実装されているため、javadocコマンドにより実行する必要があります。
 
 ## 機能
 ### 引数
 | 引数名 | 種別 | 内容 |
 |:-----------|:------------|:-----------|
-| -template <path> | 必須 | Excelひな形の場所  |
-| -sheetindex <シート番号> | 必須 | ひな形のシート番号（0～）  |
-| -reportdir <path> | 必須 | 出力先の場所  |
-| -reportfilename <fileName> | 必須 | 出力ファイル名。{0}に連番、{1}にテストクラス名が置換される。  |
+| -template ${path} | 必須 | Excelひな形の場所  |
+| -sheetindex ${シート番号} | 必須 | ひな形のシート番号（0～）  |
+| -reportdir ${path} | 必須 | 出力先の場所  |
+| -reportfilename ${fileName} | 必須 | 出力ファイル名。{0}に連番、{1}にテストクラス名が置換される。  |
 | -sorttag @xxx | 任意 | 昇順ソートするタグ（@xxx）を@xxxで指定。  |
 
 
@@ -19,8 +19,8 @@ javadocのアノテーションをセルにマッピングしたり、テスト�
 |:-----------|:------------|:-----------|
 | #cell#className | Cell | テストクラス名fqcn  |
 | #row#methodName     |  row | @Testが付いているテストメソッド名 |
-| #row@xxx     |  row | テストメソッドjavadoc内の@xxxアノテーションの中身 |
-| #row#commentText | row | テストメソッドjavadocの非アノテーション部分 |
+| #row@xxx     |  row | テストメソッドjavadoc内の@xxxタグの中身 |
+| #row#commentText | row | テストメソッドjavadocの非タグ部分 |
 | #row#staticText#xxx | row | 固定文字（この例ではxxxが出力される） |
 | #row#date#YYYY/MM/DD  | row | フォーマットにしたがった現在日付 |
 
