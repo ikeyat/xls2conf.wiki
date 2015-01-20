@@ -1,8 +1,20 @@
 ## 概要
+jUnitのテストケースのjavadocをExcelに生成させる機能です。
+javadocのアノテーションをセルにマッピングしたり、テストメソッド名を抽出することができます。
+カスタムDocletとして実装されているため、javadocコマンドにより実行する必要があります。
 
+## 機能
+| Excel埋め込みマーカ | マーカー種別 | 出力内容 |
+|:-----------|------------:|:------------:|
+| #cell#className | Cell | テストクラス名fqcn  |
+| #row#methodName     |  row | @Testが付いているテストメソッド名 |
+| #row@xxx     |  row | テストメソッドjavadoc内の@xxxアノテーションの中身 |
+| #row#commentText | row | テストメソッドjavadocの非アノテーション部分 |
+| #row#staticText#xxx | row | 固定文字（この例ではxxxが出力される） |
+| #row#date#YYYY/MM/DD  | row | フォーマットにしたがった現在日付 |
 
-## 利用方法
-
+## 利用方法(Maven)
+通常のjavadocと切り替える仕組みがないので、Mavenのprofileを使って通常javadocと切り替えると良い。
 ```xml
     <build>
         <plugins>
