@@ -1,1 +1,1 @@
-[javadoc2xls]()
+[javadoc2xls](https://github.com/ikeyat/xls2conf/wiki/javadoc2xls)
